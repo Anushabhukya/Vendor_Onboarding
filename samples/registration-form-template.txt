@@ -1,0 +1,24 @@
+Vendor Registration Form
+
+Fill in each line after the colon, then save and upload this file with your documents.
+
+Legal Name:
+Trade Name:
+Country:
+Entity Type:
+State:
+Tax ID:
+PAN:
+Registration Number:
+Incorporation Date:
+Registered Address:
+Website:
+Contact Name:
+Contact Email:
+Supply Category:
+Expected Annual Spend (USD):
+Account Holder Name:
+Bank Name:
+Account Number:
+Bank Code:
+Bank Country:
